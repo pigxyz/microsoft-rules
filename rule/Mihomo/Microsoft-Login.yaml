@@ -1,0 +1,5 @@
+payload:
+  - 'DOMAIN,login.live.com'
+  - 'DOMAIN,login.windows.net'
+  - 'DOMAIN,login.microsoftonline.com'
+  - 'DOMAIN,oauth.live.com'
